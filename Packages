@@ -18,7 +18,7 @@ SHA256: 21a0730363699f994d2fa1650184b3b38cdecb49857e38378e489d621da7c968
 
 Package: com.konton.volte
 Name: VoLTE Enabler (iOS 6-7)
-Version: 0.8+debug45
+Version: 0.8+debug50
 Architecture: iphoneos-arm
 Section: Tweaks
 Author: Konton
@@ -33,9 +33,9 @@ Description: Working calls & SMS over LTE on the iPhone 5. WWW for MDM9615M!
  - Note: Some carriers (like Verizon) have the modem sign in for texts by itself, which blocks VoLTE. After installing, this turns that off in the modem's settings. Service drops for a minute or two. Removing the tweak turns it back on.
  - 911 may or may not work on VoLTE. Don't rely on it for emergencies, thanks!
  - Icons by Saurik
-Filename: ./debs/com.konton.volte_0.8-debug45_iphoneos-arm.deb
-Size: 2285888
-MD5sum: ee55e87d8be6936c2476f387ae3e4cbb
-SHA1: edbc46e35a3ed8941d276ff16e31645c6998b322
-SHA256: 13733488475624839366b99fb45da04284be46655b12c43cb49bb752079eb28d
+Filename: ./debs/com.konton.volte_0.8-debug50_iphoneos-arm.deb
+Size: 2287000
+MD5sum: 03880d6a137ac749a250a2d0495b2cbc
+SHA1: ec40bff28361d71236430d1aa4d0bc96faff5ce4
+SHA256: e094de7769dd4a714c5ae1b3b416292b2f64763a8e9d11c061efd6e1e3afa151
 
