@@ -1,0 +1,43 @@
+Package: com.konessentials.fieldtestfullscreen
+Name: Field Test Preview
+Version: 1.1
+Architecture: iphoneos-arm
+Depends: firmware (>= 6.0), firmware (<< 10.0), cy+model.iphone (>= 5.1), cy+model.iphone (<< 9.0)
+Section: Tweaks
+Maintainer: Kon Essentials
+Author: Konton
+Description: Field Test uses the whole screen on iPhone 5 and newer.
+ Apple never gave Field Test (*3001#12345#*) a launch picture for screens
+ taller than the iPhone 4S, so iOS 6 to 9 show it small or zoomed. This adds
+ the missing pictures and changes nothing else. For iPhone 5, 5c, 5s, SE, 6,
+ 6 Plus, 6s and 6s Plus. Remove it to go back. The fix itself was tried by
+ hand on an iPhone 5 with iOS 6.1.2, not on the other phones yet.
+Filename: ./debs/com.konessentials.fieldtestfullscreen_1.1_iphoneos-arm.deb
+Size: 49508
+MD5sum: 2100da27c494288ca3fe2095407ad864
+SHA1: 8a48ca76fe4de1cb26a7dbd49dae456db2952a2c
+SHA256: 115e91f2abf982695c17ce83a14bbe02f26a58a55ce651c426cfbf78086983aa
+
+Package: com.konton.volte
+Name: VoLTE Enabler (iOS 6-7)
+Version: 0.8
+Architecture: iphoneos-arm
+Section: Tweaks
+Author: Konton
+Maintainer: Konton
+Pre-Depends: openssl
+Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.2), cy+model.iphone (>= 5.1), cy+model.iphone (<< 5.3)
+Icon: file:///usr/local/voLTE/icon.png
+Description: Working calls & SMS over LTE on the iPhone 5. WWW for MDM9615M!
+ Working calls & SMS over LTE on the iPhone 5. WWW for MDM9615M!
+ - Tested on iOS 6.1.2, 7.1.2.
+ - Please be advised: Other versions of iOS 6 & iOS 7 are untested.
+ - Note: Some carriers (like Verizon) have the modem sign in for texts by itself, which blocks VoLTE. After installing, this turns that off in the modem's settings. Service drops for a minute or two. Removing the tweak turns it back on.
+ - 911 may or may not work on VoLTE. Don't rely on it for emergencies, thanks!
+ - Icons by Saurik
+Filename: ./debs/com.konton.volte_0.8_iphoneos-arm.deb
+Size: 2277812
+MD5sum: 2dc9e08052de1cb682fde230946294fa
+SHA1: 660484920a3c601384244c8e7a7e5f974a125bef
+SHA256: 7987537293219d7ce15bc88f58d6ae5d8d855507fa9380905f32bc91cc7af4de
+

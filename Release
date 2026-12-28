@@ -1,0 +1,21 @@
+Origin: Kon Essentials
+Label: Kon Essentials
+Suite: stable
+Version: 1.0
+Codename: kon
+Architectures: iphoneos-arm
+Components: main
+Date: Mon, 28 Dec 2026 04:32:46 UTC
+Description: New software for old devices
+MD5Sum:
+ 3f0ac8cb2f9bf64d6d9ea884d569e52f 2085 Packages
+ fcbe650786a2fdf06af13cb5d4f68dd6 1117 Packages.gz
+ 3be27f8369e2d80c495e05b2936b581a 1198 Packages.bz2
+SHA1:
+ b44ed0922446380f01e7f868a6d2bf67a63b500e 2085 Packages
+ be89d8a695f7bcb7aac0bf0a33dd8f5302e700cc 1117 Packages.gz
+ 23b2fe8cf62cc0bee380967d1de67b4e09b4563b 1198 Packages.bz2
+SHA256:
+ 9d37accd1728c9d9f07a27416bbd928b0768765deb3c6d9dc6ad6c52edac6cfa 2085 Packages
+ 8d5d934405cce4cace13a8030e15788e9126bc609d8d22d6851d4cb70d76db02 1117 Packages.gz
+ 83c8b3d2b611b516f074cfb329de2e37a422756f95d0b19562b315be999f773b 1198 Packages.bz2
