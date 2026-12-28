@@ -1,0 +1,20 @@
+body { -webkit-text-size-adjust: none; }
+#page { width: 100%; }
+#banner { background-image: url(img/savanna-phone.gif); background-position: 50% 0; }
+#lion { width: 128px; height: 132px; }
+#title { height: 132px; background-image: url(img/title-phone.gif); background-repeat: no-repeat; }
+#title img { display: none; }
+#title #sp { display: inline; width: 184px; }
+#title br, .brk { display: none; }
+.st { width: 84px; }
+.bar { background-image: url(img/bar24.gif); background-repeat: repeat-x; }
+#menu td { height: 44px; background-image: url(img/bar44.gif); }
+a.menu { display: block; line-height: 44px; font-size: 11px; }
+body, td { font-size: 12px; }
+.name { font-size: 14px; }
+#title a { height: 132px; }
+.dev { width: 97px; }
+.dev .name { font-size: 12px; }
+.url { font-size: 14px; line-height: 32px; }
+.small { font-size: 10px; }
+b.menu { line-height: 44px; font-size: 13px; }
