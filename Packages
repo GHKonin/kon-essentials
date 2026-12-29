@@ -18,7 +18,7 @@ SHA256: 21a0730363699f994d2fa1650184b3b38cdecb49857e38378e489d621da7c968
 
 Package: com.konton.volte
 Name: VoLTE Enabler (iOS 6-7)
-Version: 0.8+debug68
+Version: 0.8+debug71
 Architecture: iphoneos-arm
 Section: Tweaks
 Author: Konton
@@ -28,14 +28,13 @@ Depends: mobilesubstrate, firmware (>= 6.0), firmware (<< 7.2), cy+model.iphone 
 Icon: file:///usr/local/voLTE/icon.png
 Description: Working calls & SMS over LTE on the iPhone 5. WWW for MDM9615M!
  Working calls & SMS over LTE on the iPhone 5. WWW for MDM9615M!
- - Tested on iOS 6.1.2, 7.1.2.
- - Please be advised: Other versions of iOS 6 & iOS 7 are untested.
- - Note: Some carriers (like Verizon) have the modem sign in for texts by itself, which blocks VoLTE. After installing, this turns that off in the modem's settings. Service drops for a minute or two. Removing the tweak turns it back on.
- - 911 may or may not work on VoLTE. Don't rely on it for emergencies, thanks!
- - Icons by Saurik
-Filename: ./debs/com.konton.volte_0.8-debug68_iphoneos-arm.deb
-Size: 2290696
-MD5sum: 773a0c32876ec75208dbbc6ae9fff688
-SHA1: 3fc32e8b2e82c2682f37eef99b4415c80d8d8ecf
-SHA256: e63c9fbc713189c6d806530e2882b4689e1afa87df068654cdb71cee56e40fd6
+ Please note: This is NOT guaranteed to work entirely. Depending on your carrier (and it's bundle), in addition to internet packet protocol requirements (IPv4/6), AKA-sign in latency, may influence the quality of service.
+ At first install, it is recommended to wait 5 minutes to allow the voLTE authentication request to complete.
+ 911 may or may not work on VoLTE. Don't rely on it for emergencies, thanks!
+ There will be more improvements in the future.
+Filename: ./debs/com.konton.volte_0.8-debug71_iphoneos-arm.deb
+Size: 2290726
+MD5sum: 8b2d0e9489f97b80ed602b0bfc45db6e
+SHA1: 7268bb32f1789dc281f64d62c4bcd7d28c4e0df0
+SHA256: 69a3edabbe58e9005b66f92a6b28dd04247e30bc2aa382b935d9a5d703b8a838
 
