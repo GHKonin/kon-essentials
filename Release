@@ -5,17 +5,17 @@ Version: 1.0
 Codename: kon
 Architectures: iphoneos-arm
 Components: main
-Date: Mon, 28 Dec 2026 23:37:23 UTC
+Date: Tue, 29 Dec 2026 00:37:28 UTC
 Description: New software for old devices
 MD5Sum:
- 62f372e3819e985b6450ea70ecca627c 1898 Packages
- f715507c37570eb43579205883012bb8 964 Packages.gz
- 2bb4d83e3cddc35f554ebaea5c5042d9 1079 Packages.bz2
+ 31c2e661deb55bf8ee7e5393d928badb 1898 Packages
+ ea3965d35f36b3f16f0e4c5ba82c656a 963 Packages.gz
+ 1ffdd214211a3810a5b1d0a24c665d1e 1085 Packages.bz2
 SHA1:
- 5d323b6d48a6f9ca14cd21803ad942e80084d0a1 1898 Packages
- c77cc2a0b74daa90bb7fbc82bc1f5c367ecad147 964 Packages.gz
- f29e82673ce4a5bc2277332dca98658c89999f14 1079 Packages.bz2
+ 05868cd1668d18a555158231a5a3adf636767e8c 1898 Packages
+ cd17e822e1eca728497855b1046b49d1a1bff881 963 Packages.gz
+ a55a91f6d0c338f5f4e41d1ee8bde02f33631019 1085 Packages.bz2
 SHA256:
- 551d25d28a59a45b548e139f90d5bd39cee08c55694a741ed9d539bff1423e5a 1898 Packages
- 92b68706c76432da1ec9d0560f60701106eac10f1b8025620091c43c4088dd1e 964 Packages.gz
- de5e6d7b2cd44d98f926fb06640a158f76138169ab5552c0a791e9b56802bba7 1079 Packages.bz2
+ 1f9ffb646a824de8a7810b029bf54390729df4048b7c42d3919cc236ccf69153 1898 Packages
+ fe94658ca98ffc28acfa379d394afb8ffdc20eced5d06dd9b43c38437b462b56 963 Packages.gz
+ bf5473ba5caca7f624fae8bf942d0262d53ed76443a3713b37a0aac6e8da40f7 1085 Packages.bz2
