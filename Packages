@@ -18,7 +18,7 @@ SHA256: 21a0730363699f994d2fa1650184b3b38cdecb49857e38378e489d621da7c968
 
 Package: com.konton.volte
 Name: VoLTE Enabler (iOS 6-7)
-Version: 0.8+debug79
+Version: 0.8+debug82
 Architecture: iphoneos-arm
 Section: Tweaks
 Author: Konton
@@ -32,9 +32,9 @@ Description: Working calls & SMS over LTE on the iPhone 5. WWW for MDM9615M!
  At first install, it is recommended to wait 5 minutes to allow the voLTE authentication request to complete.
  911 may or may not work on VoLTE. Don't rely on it for emergencies, thanks!
  There will be more improvements in the future.
-Filename: ./debs/com.konton.volte_0.8-debug79_iphoneos-arm.deb
-Size: 2317468
-MD5sum: 97c4ea85499aef8c922502fa064902e2
-SHA1: 713dc406f3487a10074b5eeba47c070ab0773ab3
-SHA256: 967bd7e4ccf862bcb347c79f8e650def751809b49b77b917465c905c21bb7e41
+Filename: ./debs/com.konton.volte_0.8-debug82_iphoneos-arm.deb
+Size: 2342890
+MD5sum: e95c47c2f3649cf8d41d2422758c3888
+SHA1: 5c0a9110a07463fef2d74660ad004c0c9a5692e1
+SHA256: 26b4daf78b8bd1d0513381621f6ca09969f7952ec4a6a8c5d95e34260e80728f
 
